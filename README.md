@@ -1,10 +1,18 @@
-# 迦勒底·人理记录馆
+# 事象记录电脑魔·拉普拉斯
+
+**迦勒底人理记录馆**　·　事象記録電脳魔・ラプラス
 
 **Fate/Grand Order 剧情阅读工具 · Windows 64 位**
 
 按日服开放时间浏览主线与活动，下载后可以离线重读。支持日中对照、全文搜索、AI 翻译和按章导出。
 
 **[下载 Windows 便携版](https://github.com/shiyisha/Chaldea-Archive/releases/latest/download/Chaldea-Archive-Windows-x64.zip)**　·　[版本记录与校验值](https://github.com/shiyisha/Chaldea-Archive/releases)　·　[完整使用说明](GUIDE.txt)
+
+## 章节全文检索
+
+在左栏选择「主线」，输入中文或日文即可搜索所有已下载主线的对白、旁白、选项和说话人。点选命中章节，中栏就会列出本章内的结果。也可以直接在中栏检索当前章，点选结果会高亮对应台词。需要按标题或编号查找时，切到「标题 / ID」。
+
+活动和已下载分类也支持按范围检索。程序仍使用 FGOStory.exe 和原来的书库，已有用户可直接升级。
 
 ## v3.0 灵子观测终端
 
