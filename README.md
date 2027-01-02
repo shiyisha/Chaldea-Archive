@@ -6,7 +6,15 @@
 
 按日服开放时间浏览主线与活动，下载后可以离线重读。支持日中对照、全文搜索、AI 翻译和按章导出。
 
-**[下载 Windows 便携版](https://github.com/shiyisha/Chaldea-Archive/releases/latest/download/Chaldea-Archive-Windows-x64.zip)**　·　[版本记录与校验值](https://github.com/shiyisha/Chaldea-Archive/releases)　·　[完整使用说明](GUIDE.txt)
+**[下载 Windows 便携版](https://github.com/ChaldeaLaplace/Chaldea-Archive/releases/latest/download/Chaldea-Archive-Windows-x64.zip)**　·　[版本记录与校验值](https://github.com/ChaldeaLaplace/Chaldea-Archive/releases)　·　[完整使用说明](GUIDE.txt)
+
+**旧版升级提示**　GitHub 账号已更名。v3.0.1 及更早版本请先退出并备份「FGO剧情数据」，再把新版 ZIP 解压到原目录，替换同名文件。保留原数据文件夹，以后即可在软件内更新。
+
+## 网络与下载
+
+「设置 → 同步与更新线路」默认智能选择，优先国内直连，连接失败时尝试系统线路。也可以固定为国内直连、系统线路或自定义 HTTP 代理。直连通过 Windows 物理网卡访问公开源站，使用阿里公共 DNS 解析公开域名，不修改系统设置。可用性取决于网络环境。
+
+「检测线路」可分别测试双服目录、正文、版本检查和更新包访问。选好线路后请保存设置。翻译线路单独配置，默认跟随系统代理。检测不调用模型。
 
 ## 章节全文检索
 
@@ -54,8 +62,8 @@
 
 ## 如何更新
 
-- **v2.1.0 及以上**　打开「设置 → 检查更新」。有新版时点击「一键更新并重启」。请先完成翻译、同步或导出任务。程序会校验便携包，自动备份旧版和数据库，在原位置重启。
-- **v2.0.0 及更早**　请先退出旧版，备份「FGO剧情数据」，再将新版 ZIP 完整解压到原文件夹，替换同名文件。保留原来的数据文件夹，之后即可在软件内更新。
+- **v3.1.0 及以上**　打开「设置 → 检查更新」。有新版时点击「一键更新并重启」。请先完成翻译、同步或导出任务。中断后可重试续传。程序会校验便携包，自动备份旧版和数据库，在原位置重启。
+- **v3.0.1 及更早**　请先退出旧版，备份「FGO剧情数据」，再将新版 ZIP 完整解压到原文件夹，替换同名文件。保留原来的数据文件夹，之后即可在软件内更新。
 - 更新保留已下载的剧情、翻译记录、进度、规则和导出文件。自动备份放在程序旁的「备份」目录，其中可能含个人数据，请勿分享。
 
 ## 数据与费用
@@ -66,4 +74,4 @@
 
 本项目为非官方工具。剧情目录和脚本来源于 [Atlas Academy](https://apps.atlasacademy.io/db/JP/wars)，时间轴参考 Mooncell 与日服官网。游戏内容归相应权利人所有，请仅在授权范围内使用。
 
-[字体许可](FONT-LICENSES.txt) · [反馈问题](https://github.com/shiyisha/Chaldea-Archive/issues)
+[字体许可](FONT-LICENSES.txt) · [反馈问题](https://github.com/ChaldeaLaplace/Chaldea-Archive/issues)
